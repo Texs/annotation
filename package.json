@@ -1,0 +1,26 @@
+{
+  "name": "satellite-image-annotation-tools",
+  "version": "1.0.0",
+  "description": "A curated collection of annotation tools for satellite and aerial imagery",
+  "scripts": {
+    "update-readme": "python scripts/update_readme.py",
+    "check-links": "npx markdown-link-check README.md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/satellite-image-deep-learning/annotation.git"
+  },
+  "keywords": [
+    "satellite",
+    "imagery",
+    "annotation",
+    "deep-learning",
+    "remote-sensing",
+    "computer-vision"
+  ],
+  "author": "Satellite Image Deep Learning Community",
+  "license": "MIT",
+  "devDependencies": {
+    "markdown-link-check": "^3.10.3"
+  }
+}
