@@ -1,0 +1,3 @@
+# Requirements for repository maintenance scripts
+# Currently no external dependencies needed as scripts use only standard library
+# This file exists for future extensibility
